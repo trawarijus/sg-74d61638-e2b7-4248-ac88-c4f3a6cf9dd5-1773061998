@@ -29,7 +29,7 @@ export default function Home() {
                 Don't Just Watch Them Grow. Help Them Thrive.
               </h1>
               
-              <p className="text-xl lg:text-2xl text-gray-700 dark:text-gray-300 mb-8 leading-relaxed">Where Intelligent Play Meets Infinite Potential. NTC-inspired cognitive development, movement, creativity, and emotional growth for children 
+              <p className="text-xl lg:text-2xl text-gray-700 dark:text-gray-300 mb-8 leading-relaxed" style={{ fontSize: "18px", lineHeight: "1.5" }}>Where Intelligent Play Meets Infinite Potential. NTC-inspired cognitive development, movement, creativity, and emotional growth for children 
 aged 3-12.
               </p>
               
