@@ -7,10 +7,10 @@ import { Brain, Heart, Sparkles, Users, ArrowRight, Check, Star } from "lucide-r
 export default function Home() {
   return (
     <>
-      <SEO 
+      <SEO
         title="TALENTA.KIDS - Premium Child Development Center"
-        description="Where Intelligent Play Meets Infinite Potential. NTC-inspired cognitive development for children aged 3-12."
-      />
+        description="Where Intelligent Play Meets Infinite Potential. NTC-inspired cognitive development for children aged 3-12." />
+      
       
       <div className="min-h-screen">
         {/* Hero Section */}
@@ -29,8 +29,8 @@ export default function Home() {
                 Don't Just Watch Them Grow. Help Them Thrive.
               </h1>
               
-              <p className="text-xl lg:text-2xl text-gray-700 dark:text-gray-300 mb-8 leading-relaxed">
-                Where Intelligent Play Meets Infinite Potential. NTC-inspired cognitive development, movement, creativity, and emotional growth for children aged 3-12.
+              <p className="text-xl lg:text-2xl text-gray-700 dark:text-gray-300 mb-8 leading-relaxed">Where Intelligent Play Meets Infinite Potential. NTC-inspired cognitive development, movement, creativity, and emotional growth for children 
+aged 3-12.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 mb-12">
@@ -409,9 +409,9 @@ export default function Home() {
             <div className="grid md:grid-cols-3 gap-8">
               <Card className="p-8">
                 <div className="flex gap-1 mb-4">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-5 h-5 fill-amber-400 text-amber-400" />
-                  ))}
+                  {[...Array(5)].map((_, i) =>
+                  <Star key={i} className="w-5 h-5 fill-amber-400 text-amber-400" />
+                  )}
                 </div>
                 <p className="text-gray-700 dark:text-gray-300 mb-4 italic">
                   "For the first time since returning to work, I don't feel guilty. My daughter comes home excited to tell me what she learned and created. This is the environment I always hoped existed."
@@ -421,9 +421,9 @@ export default function Home() {
 
               <Card className="p-8">
                 <div className="flex gap-1 mb-4">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-5 h-5 fill-amber-400 text-amber-400" />
-                  ))}
+                  {[...Array(5)].map((_, i) =>
+                  <Star key={i} className="w-5 h-5 fill-amber-400 text-amber-400" />
+                  )}
                 </div>
                 <p className="text-gray-700 dark:text-gray-300 mb-4 italic">
                   "The progress reports are incredible. I can actually see my son's cognitive development week by week. He went from shy and hesitant to confident and curious in just three months."
@@ -433,9 +433,9 @@ export default function Home() {
 
               <Card className="p-8">
                 <div className="flex gap-1 mb-4">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-5 h-5 fill-amber-400 text-amber-400" />
-                  ))}
+                  {[...Array(5)].map((_, i) =>
+                  <Star key={i} className="w-5 h-5 fill-amber-400 text-amber-400" />
+                  )}
                 </div>
                 <p className="text-gray-700 dark:text-gray-300 mb-4 italic">
                   "This isn't daycare—it's an investment in my child's future. The NTC approach combined with the caring staff has completely transformed how my twins interact with the world."
@@ -510,6 +510,6 @@ export default function Home() {
           </div>
         </footer>
       </div>
-    </>
-  );
+    </>);
+
 }
