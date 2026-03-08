@@ -5,6 +5,7 @@ import { Card } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import Link from "next/link";
 
 export default function Contact() {
   return (
@@ -165,7 +166,7 @@ export default function Contact() {
                     Experience TALENTA.KIDS firsthand. Schedule a private tour and see our programs in action.
                   </p>
                   <Button asChild size="lg" className="w-full bg-violet-600 hover:bg-violet-700">
-                    <a href="/tour">Schedule Your Private Tour</a>
+                    <Link href="/tour">Schedule Your Private Tour</Link>
                   </Button>
                 </Card>
               </div>
@@ -209,7 +210,7 @@ export default function Contact() {
               <Card className="p-6">
                 <h3 className="text-lg font-bold mb-2">What is the NTC approach?</h3>
                 <p className="text-gray-600 dark:text-gray-400">
-                  The Nikola Tesla Center (NTC) approach is based on neuroscience research emphasizing discovery-based learning, associative intelligence, and multi-sensory engagement. Learn more on our <a href="/approach" className="text-violet-600 dark:text-violet-400 hover:underline">Approach page</a>.
+                  The Nikola Tesla Center (NTC) approach is based on neuroscience research emphasizing discovery-based learning, associative intelligence, and multi-sensory engagement. Learn more on our <Link href="/approach" className="text-violet-600 dark:text-violet-400 hover:underline">Approach page</Link>.
                 </p>
               </Card>
             </div>
