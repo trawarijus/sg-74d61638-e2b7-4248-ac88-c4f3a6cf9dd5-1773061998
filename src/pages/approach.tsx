@@ -2,250 +2,362 @@ import { SEO } from "@/components/SEO";
 import { Navigation } from "@/components/Navigation";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+import { Brain, Lightbulb, Target, TrendingUp, Zap, Users, Sparkles, ArrowRight, CheckCircle2 } from "lucide-react";
 import Link from "next/link";
-import { Brain, Lightbulb, Target, Zap, ArrowRight, Check } from "lucide-react";
 
 export default function Approach() {
   return (
     <>
       <SEO
         title="Our Approach - TALENTA.KIDS"
-        description="Learn about the NTC-inspired methodology that makes TALENTA.KIDS different from traditional daycare centers."
+        description="Discover the NTC-inspired methodology behind TALENTA.KIDS: intelligent play, discovery-based learning, and scientifically-proven child development techniques."
       />
 
       <Navigation />
 
-      <div className="min-h-screen pt-20">
+      <div className="min-h-screen bg-white dark:bg-gray-950">
         {/* Hero Section */}
-        <section className="relative overflow-hidden bg-gradient-to-br from-violet-50 via-pink-50 to-amber-50 dark:from-violet-950 dark:via-pink-950 dark:to-amber-950 py-20">
-          <div className="max-w-7xl mx-auto px-6">
-            <div className="max-w-3xl">
-              <h1 className="text-5xl lg:text-6xl font-bold mb-6 bg-gradient-to-r from-violet-900 via-pink-900 to-amber-900 dark:from-violet-100 dark:via-pink-100 dark:to-amber-100 bg-clip-text text-transparent">
-                The Science Behind Intelligent Play
+        <section className="relative min-h-[80vh] flex items-center overflow-hidden bg-gradient-to-br from-white via-brand-purple/5 to-brand-green/5 dark:from-gray-950 dark:via-brand-purple/10 dark:to-brand-green/10">
+          <div className="absolute top-10 right-10 w-[600px] h-[600px] bg-brand-green/20 rounded-full blur-3xl animate-pulse" />
+          <div className="absolute bottom-10 left-10 w-[500px] h-[500px] bg-brand-yellow/20 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1.5s' }} />
+          
+          <div className="relative z-10 max-w-7xl mx-auto px-6 py-24">
+            <div className="max-w-4xl">
+              <Badge className="bg-brand-purple text-white px-6 py-2 text-base font-bold mb-6 shadow-lg shadow-brand-purple/30">
+                The NTC Approach
+              </Badge>
+              
+              <h1 className="font-display text-6xl lg:text-7xl font-black mb-8 leading-[1.05]">
+                The Science Behind{" "}
+                <span className="relative inline-block">
+                  <span className="relative z-10 bg-gradient-to-r from-brand-green via-brand-purple to-brand-yellow bg-clip-text text-transparent">
+                    Intelligent Play
+                  </span>
+                  <span className="absolute -bottom-3 left-0 w-full h-4 bg-brand-yellow/40 rounded-full blur-md" />
+                </span>
               </h1>
-              <p className="text-xl text-gray-700 dark:text-gray-300 leading-relaxed">
-                Our NTC-inspired approach transforms ordinary moments into extraordinary developmental opportunities. Here's how we do it.
+              
+              <p className="text-2xl text-gray-700 dark:text-gray-300 leading-relaxed mb-10">
+                Our methodology is based on neuroscience research from the Nikola Tesla Center (NTC), 
+                combining cognitive psychology, discovery-based learning, and multi-sensory engagement 
+                to create compound developmental growth.
               </p>
+
+              <Button asChild size="lg" className="bg-brand-green hover:bg-brand-green/90 text-white font-bold text-lg px-10 py-7 rounded-2xl shadow-xl shadow-brand-green/30">
+                <Link href="/tour">
+                  See It In Action <ArrowRight className="ml-2" />
+                </Link>
+              </Button>
             </div>
           </div>
         </section>
 
-        {/* The NTC Method */}
-        <section className="py-20 bg-white dark:bg-gray-950">
+        {/* What is NTC */}
+        <section className="py-24 bg-white dark:bg-gray-950">
           <div className="max-w-7xl mx-auto px-6">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl lg:text-5xl font-bold mb-4">What is the NTC Method?</h2>
-              <p className="text-xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto">
-                The Nikola Tesla Center (NTC) approach is based on neuroscience research showing that children learn best through discovery, association, and multi-sensory engagement.
-              </p>
-            </div>
-
-            <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-              <Card className="p-8">
-                <div className="w-16 h-16 bg-violet-100 dark:bg-violet-900/30 rounded-2xl flex items-center justify-center mb-6">
-                  <Brain className="w-8 h-8 text-violet-600 dark:text-violet-400" />
+            <div className="grid lg:grid-cols-2 gap-16 items-center">
+              <div>
+                <Badge className="bg-brand-green text-white px-4 py-2 mb-4">The Foundation</Badge>
+                <h2 className="font-display text-5xl font-black mb-6 leading-tight">
+                  What is the{" "}
+                  <span className="text-brand-green">NTC Methodology</span>?
+                </h2>
+                <div className="space-y-4 text-lg text-gray-700 dark:text-gray-300">
+                  <p>
+                    The Nikola Tesla Center (NTC) approach is a research-backed framework developed 
+                    by cognitive scientists and educators focused on how children actually learn—through 
+                    discovery, association, and multi-sensory engagement.
+                  </p>
+                  <p>
+                    Unlike traditional "sit-and-listen" education, NTC recognizes that a child's brain 
+                    is wired for exploration. When children discover patterns themselves, neural pathways 
+                    form stronger and faster than any lecture could create.
+                  </p>
+                  <p className="font-semibold text-gray-900 dark:text-gray-100">
+                    At TALENTA.KIDS, we've adapted this methodology specifically for ages 3-12, 
+                    creating an environment where discovery feels like magic.
+                  </p>
                 </div>
-                <h3 className="text-2xl font-bold mb-4">Discovery-Based Learning</h3>
-                <p className="text-gray-600 dark:text-gray-400 mb-4">
-                  Children don't memorize facts—they discover principles. We create environments where the "aha!" moment happens naturally, cementing knowledge permanently.
-                </p>
-                <ul className="space-y-2">
-                  <li className="flex items-center gap-2 text-sm">
-                    <Check className="w-4 h-4 text-green-600" />
-                    <span>Self-directed exploration</span>
-                  </li>
-                  <li className="flex items-center gap-2 text-sm">
-                    <Check className="w-4 h-4 text-green-600" />
-                    <span>Guided curiosity</span>
-                  </li>
-                  <li className="flex items-center gap-2 text-sm">
-                    <Check className="w-4 h-4 text-green-600" />
-                    <span>Failure as learning</span>
-                  </li>
-                </ul>
-              </Card>
+              </div>
 
-              <Card className="p-8">
-                <div className="w-16 h-16 bg-pink-100 dark:bg-pink-900/30 rounded-2xl flex items-center justify-center mb-6">
-                  <Lightbulb className="w-8 h-8 text-pink-600 dark:text-pink-400" />
+              <Card className="p-10 bg-gradient-to-br from-brand-green/10 via-white to-brand-purple/10 dark:from-brand-green/20 dark:via-gray-900 dark:to-brand-purple/20 border-2 border-brand-green">
+                <h3 className="font-display text-2xl font-bold mb-6 text-gray-900 dark:text-gray-100">Core NTC Principles</h3>
+                <div className="space-y-4">
+                  {[
+                    { icon: Brain, title: "Associative Intelligence", desc: "Building connections between concepts naturally" },
+                    { icon: Lightbulb, title: "Discovery-First Learning", desc: "Children find answers through guided exploration" },
+                    { icon: Zap, title: "Multi-Sensory Engagement", desc: "Activating visual, auditory, and kinesthetic learning" },
+                    { icon: TrendingUp, title: "Compound Growth", desc: "Each skill builds exponentially on previous ones" }
+                  ].map((principle, i) => (
+                    <div key={i} className="flex items-start gap-4">
+                      <div className="w-12 h-12 rounded-xl bg-brand-green/20 flex items-center justify-center shrink-0">
+                        <principle.icon className="w-6 h-6 text-brand-green" />
+                      </div>
+                      <div>
+                        <h4 className="font-bold text-gray-900 dark:text-gray-100 mb-1">{principle.title}</h4>
+                        <p className="text-gray-600 dark:text-gray-400 text-sm">{principle.desc}</p>
+                      </div>
+                    </div>
+                  ))}
                 </div>
-                <h3 className="text-2xl font-bold mb-4">Associative Intelligence</h3>
-                <p className="text-gray-600 dark:text-gray-400 mb-4">
-                  The NTC method teaches children to connect concepts across domains—math becomes music, art becomes geometry, movement becomes storytelling.
-                </p>
-                <ul className="space-y-2">
-                  <li className="flex items-center gap-2 text-sm">
-                    <Check className="w-4 h-4 text-green-600" />
-                    <span>Cross-domain thinking</span>
-                  </li>
-                  <li className="flex items-center gap-2 text-sm">
-                    <Check className="w-4 h-4 text-green-600" />
-                    <span>Pattern recognition</span>
-                  </li>
-                  <li className="flex items-center gap-2 text-sm">
-                    <Check className="w-4 h-4 text-green-600" />
-                    <span>Creative connections</span>
-                  </li>
-                </ul>
-              </Card>
-
-              <Card className="p-8">
-                <div className="w-16 h-16 bg-amber-100 dark:bg-amber-900/30 rounded-2xl flex items-center justify-center mb-6">
-                  <Target className="w-8 h-8 text-amber-600 dark:text-amber-400" />
-                </div>
-                <h3 className="text-2xl font-bold mb-4">Multi-Sensory Engagement</h3>
-                <p className="text-gray-600 dark:text-gray-400 mb-4">
-                  Learning happens faster and deeper when multiple senses are engaged. We architect experiences that involve touch, sight, sound, and movement simultaneously.
-                </p>
-                <ul className="space-y-2">
-                  <li className="flex items-center gap-2 text-sm">
-                    <Check className="w-4 h-4 text-green-600" />
-                    <span>Tactile exploration</span>
-                  </li>
-                  <li className="flex items-center gap-2 text-sm">
-                    <Check className="w-4 h-4 text-green-600" />
-                    <span>Visual-spatial activities</span>
-                  </li>
-                  <li className="flex items-center gap-2 text-sm">
-                    <Check className="w-4 h-4 text-green-600" />
-                    <span>Kinesthetic learning</span>
-                  </li>
-                </ul>
-              </Card>
-
-              <Card className="p-8">
-                <div className="w-16 h-16 bg-green-100 dark:bg-green-900/30 rounded-2xl flex items-center justify-center mb-6">
-                  <Zap className="w-8 h-8 text-green-600 dark:text-green-400" />
-                </div>
-                <h3 className="text-2xl font-bold mb-4">Cognitive Load Optimization</h3>
-                <p className="text-gray-600 dark:text-gray-400 mb-4">
-                  We challenge children at the edge of their ability—not too easy, not too hard. This "flow state" is where accelerated learning happens.
-                </p>
-                <ul className="space-y-2">
-                  <li className="flex items-center gap-2 text-sm">
-                    <Check className="w-4 h-4 text-green-600" />
-                    <span>Age-adapted difficulty</span>
-                  </li>
-                  <li className="flex items-center gap-2 text-sm">
-                    <Check className="w-4 h-4 text-green-600" />
-                    <span>Progressive challenges</span>
-                  </li>
-                  <li className="flex items-center gap-2 text-sm">
-                    <Check className="w-4 h-4 text-green-600" />
-                    <span>Individual pacing</span>
-                  </li>
-                </ul>
               </Card>
             </div>
           </div>
         </section>
 
-        {/* How It's Different */}
-        <section className="py-20 bg-violet-50 dark:bg-violet-950/20">
+        {/* How We Apply It */}
+        <section className="py-24 bg-gradient-to-br from-brand-yellow/5 via-white to-brand-purple/5 dark:from-brand-yellow/10 dark:via-gray-950 dark:to-brand-purple/10">
           <div className="max-w-7xl mx-auto px-6">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl lg:text-5xl font-bold mb-4">
-                Traditional Daycare vs. TALENTA.KIDS
+            <div className="text-center max-w-3xl mx-auto mb-20">
+              <Badge className="bg-brand-purple text-white px-6 py-2 text-base font-bold mb-6">
+                In Practice
+              </Badge>
+              <h2 className="font-display text-5xl font-black mb-6">
+                How NTC Comes to Life at TALENTA.KIDS
+              </h2>
+              <p className="text-xl text-gray-700 dark:text-gray-300">
+                Every activity is intentionally designed around these neuroscience principles, 
+                transforming abstract theory into tangible developmental wins.
+              </p>
+            </div>
+
+            <div className="grid lg:grid-cols-3 gap-8">
+              {[
+                {
+                  step: "01",
+                  color: "green",
+                  title: "Structured Environment",
+                  description: "We create spaces and activities that naturally invite exploration—puzzles that look like toys, movement courses that feel like adventure."
+                },
+                {
+                  step: "02",
+                  color: "purple",
+                  title: "Guided Discovery",
+                  description: "Educators don't give answers—they ask questions. 'What happens if we try this?' 'Can you find another way?' Children arrive at conclusions themselves."
+                },
+                {
+                  step: "03",
+                  color: "yellow",
+                  title: "Reinforce & Expand",
+                  description: "Once a child masters a concept, we immediately layer complexity, creating continuous growth momentum."
+                }
+              ].map((step, i) => (
+                <Card key={i} className="p-10 bg-white dark:bg-gray-900 border-2 border-gray-100 dark:border-gray-800 hover:border-brand-purple hover:shadow-2xl transition-all duration-300">
+                  <Badge className={`bg-brand-${step.color} text-white px-6 py-2 text-2xl font-black mb-6`}>
+                    {step.step}
+                  </Badge>
+                  <h3 className="font-display text-2xl font-bold mb-4 text-gray-900 dark:text-gray-100">
+                    {step.title}
+                  </h3>
+                  <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
+                    {step.description}
+                  </p>
+                </Card>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Real Examples */}
+        <section className="py-24 bg-white dark:bg-gray-950">
+          <div className="max-w-7xl mx-auto px-6">
+            <div className="text-center max-w-3xl mx-auto mb-20">
+              <h2 className="font-display text-5xl font-black mb-6">
+                From Theory to Reality
+              </h2>
+              <p className="text-xl text-gray-700 dark:text-gray-300">
+                Here's what NTC-inspired intelligent play actually looks like in a child's day:
+              </p>
+            </div>
+
+            <div className="space-y-8">
+              {[
+                {
+                  activity: "Morning Logic Session",
+                  traditional: "Worksheets with simple addition problems",
+                  ntc: "Pattern-building with physical blocks where children discover that 3 reds + 2 blues always equals 5 total—then apply it to real scenarios",
+                  outcome: "Deep understanding of mathematical relationships, not just memorization"
+                },
+                {
+                  activity: "Kinetic Development",
+                  traditional: "Free play on playground equipment",
+                  ntc: "Obstacle courses requiring sequencing (crawl, jump, balance) where each success unlocks the next challenge level",
+                  outcome: "Motor skills + problem-solving + confidence in one integrated experience"
+                },
+                {
+                  activity: "Creative Expression",
+                  traditional: "Copy a teacher's art example",
+                  ntc: "Explore different textures, colors, and materials with prompts like 'How can you show happiness without drawing a face?'",
+                  outcome: "Original thinking, emotional vocabulary, and creative confidence"
+                }
+              ].map((example, i) => (
+                <Card key={i} className="p-10 bg-gradient-to-r from-white to-gray-50 dark:from-gray-900 dark:to-gray-800 border-2 border-gray-100 dark:border-gray-800">
+                  <div className="grid lg:grid-cols-3 gap-8">
+                    <div>
+                      <Badge className="bg-brand-green text-white px-4 py-2 mb-4 font-bold">
+                        {example.activity}
+                      </Badge>
+                      <div className="space-y-4">
+                        <div>
+                          <p className="text-sm font-semibold text-gray-500 dark:text-gray-400 mb-2">Traditional Approach:</p>
+                          <p className="text-gray-700 dark:text-gray-300">{example.traditional}</p>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div>
+                      <p className="text-sm font-semibold text-brand-purple mb-2">NTC at TALENTA.KIDS:</p>
+                      <p className="text-gray-900 dark:text-gray-100 font-medium leading-relaxed">
+                        {example.ntc}
+                      </p>
+                    </div>
+                    
+                    <div className="bg-brand-purple/5 dark:bg-brand-purple/10 p-6 rounded-2xl">
+                      <p className="text-sm font-semibold text-gray-900 dark:text-gray-100 mb-2">Result:</p>
+                      <p className="text-gray-700 dark:text-gray-300">
+                        {example.outcome}
+                      </p>
+                    </div>
+                  </div>
+                </Card>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Why It Works */}
+        <section className="py-24 bg-gradient-to-br from-brand-green/5 via-white to-brand-yellow/5 dark:from-brand-green/10 dark:via-gray-950 dark:to-brand-yellow/10">
+          <div className="max-w-7xl mx-auto px-6">
+            <div className="text-center max-w-3xl mx-auto mb-20">
+              <Badge className="bg-brand-yellow text-gray-900 px-6 py-2 text-base font-bold mb-6">
+                The Neuroscience
+              </Badge>
+              <h2 className="font-display text-5xl font-black mb-6">
+                Why This Approach Creates Lasting Change
               </h2>
             </div>
 
-            <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-              <Card className="p-8 bg-white dark:bg-gray-900">
-                <h3 className="text-2xl font-bold mb-6 text-gray-500 dark:text-gray-400">Traditional Daycare</h3>
-                <ul className="space-y-4">
-                  <li className="flex items-start gap-3">
-                    <span className="text-red-500 text-xl shrink-0">✗</span>
-                    <span className="text-gray-600 dark:text-gray-400">Focus on supervision and time-passing</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="text-red-500 text-xl shrink-0">✗</span>
-                    <span className="text-gray-600 dark:text-gray-400">Unstructured or repetitive activities</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="text-red-500 text-xl shrink-0">✗</span>
-                    <span className="text-gray-600 dark:text-gray-400">Screen time as a convenience tool</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="text-red-500 text-xl shrink-0">✗</span>
-                    <span className="text-gray-600 dark:text-gray-400">Minimal parent communication</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="text-red-500 text-xl shrink-0">✗</span>
-                    <span className="text-gray-600 dark:text-gray-400">One-size-fits-all approach</span>
-                  </li>
-                </ul>
+            <div className="grid md:grid-cols-2 gap-10">
+              <Card className="p-10 bg-white dark:bg-gray-900 border-2 border-brand-green">
+                <Sparkles className="w-12 h-12 text-brand-green mb-6" />
+                <h3 className="font-display text-2xl font-bold mb-4 text-gray-900 dark:text-gray-100">
+                  Stronger Neural Pathways
+                </h3>
+                <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
+                  When children discover concepts themselves, the brain creates deeper connections 
+                  than when information is passively received. This is why NTC-based learning "sticks" 
+                  better than traditional instruction.
+                </p>
+                <div className="space-y-3">
+                  {[
+                    "Self-discovered knowledge = permanent retention",
+                    "Multi-sensory engagement activates more brain regions",
+                    "Pattern recognition builds transferable intelligence"
+                  ].map((point, i) => (
+                    <div key={i} className="flex items-start gap-3">
+                      <CheckCircle2 className="w-5 h-5 text-brand-green shrink-0 mt-0.5" />
+                      <span className="text-gray-700 dark:text-gray-300">{point}</span>
+                    </div>
+                  ))}
+                </div>
               </Card>
 
-              <Card className="p-8 bg-gradient-to-br from-violet-100 via-pink-100 to-amber-100 dark:from-violet-950 dark:via-pink-950 dark:to-amber-950 border-2 border-violet-200 dark:border-violet-800">
-                <h3 className="text-2xl font-bold mb-6 text-violet-900 dark:text-violet-100">TALENTA.KIDS</h3>
-                <ul className="space-y-4">
-                  <li className="flex items-start gap-3">
-                    <span className="text-green-600 text-xl shrink-0">✓</span>
-                    <span className="font-medium">Structured cognitive development daily</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="text-green-600 text-xl shrink-0">✓</span>
-                    <span className="font-medium">NTC-inspired intelligent play methodology</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="text-green-600 text-xl shrink-0">✓</span>
-                    <span className="font-medium">Zero empty screen time, 100% active engagement</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="text-green-600 text-xl shrink-0">✓</span>
-                    <span className="font-medium">Weekly progress updates and transparency</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="text-green-600 text-xl shrink-0">✓</span>
-                    <span className="font-medium">Age-adapted development tracks</span>
-                  </li>
-                </ul>
+              <Card className="p-10 bg-white dark:bg-gray-900 border-2 border-brand-purple">
+                <Users className="w-12 h-12 text-brand-purple mb-6" />
+                <h3 className="font-display text-2xl font-bold mb-4 text-gray-900 dark:text-gray-100">
+                  Intrinsic Motivation
+                </h3>
+                <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
+                  Discovery-based learning taps into children's natural curiosity. They want to solve 
+                  the puzzle, master the movement, complete the challenge—not because they're told to, 
+                  but because it's genuinely engaging.
+                </p>
+                <div className="space-y-3">
+                  {[
+                    "Learning becomes self-reinforcing",
+                    "Confidence grows with every small win",
+                    "Develops lifelong love of learning"
+                  ].map((point, i) => (
+                    <div key={i} className="flex items-start gap-3">
+                      <CheckCircle2 className="w-5 h-5 text-brand-purple shrink-0 mt-0.5" />
+                      <span className="text-gray-700 dark:text-gray-300">{point}</span>
+                    </div>
+                  ))}
+                </div>
               </Card>
-            </div>
-          </div>
-        </section>
-
-        {/* Our Curriculum Philosophy */}
-        <section className="py-20 bg-white dark:bg-gray-950">
-          <div className="max-w-4xl mx-auto px-6">
-            <h2 className="text-4xl lg:text-5xl font-bold mb-8 text-center">Our Curriculum Philosophy</h2>
-            <div className="prose prose-lg dark:prose-invert max-w-none">
-              <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed mb-6">
-                We believe childhood is not a preparation phase for "real life"—it IS real life. Every moment matters. Every interaction shapes the brain. Every challenge builds confidence.
-              </p>
-              <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed mb-6">
-                That's why our curriculum doesn't separate "learning time" from "play time." At TALENTA.KIDS, they are one and the same. When a child builds a tower with blocks, they're not just playing—they're developing spatial reasoning, physics intuition, and problem-solving skills.
-              </p>
-              <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-                When they collaborate on a group art project, they're not just making a mess—they're practicing negotiation, empathy, and creative expression. This is intelligent play. This is the TALENTA.KIDS difference.
-              </p>
             </div>
           </div>
         </section>
 
         {/* CTA Section */}
-        <section className="py-20 bg-gradient-to-br from-violet-900 via-pink-900 to-amber-900 text-white">
-          <div className="max-w-4xl mx-auto px-6 text-center">
-            <h2 className="text-4xl lg:text-5xl font-bold mb-6">
-              See Our Approach in Action
+        <section className="py-24 bg-gradient-to-r from-brand-green via-brand-purple to-brand-yellow relative overflow-hidden">
+          <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC4xIj48cGF0aCBkPSJNMzYgMzRjMC0yLjIxLTEuNzktNC00LTRzLTQgMS43OS00IDQgMS43OSA0IDQgNCA0LTEuNzkgNC00eiIvPjwvZz48L2c+PC9zdmc+')] opacity-20" />
+          
+          <div className="relative max-w-4xl mx-auto px-6 text-center">
+            <h2 className="font-display text-5xl lg:text-6xl font-black mb-8 text-white">
+              Experience NTC-Inspired Learning Firsthand
             </h2>
-            <p className="text-xl mb-8 opacity-90">
-              Schedule a tour and watch how intelligent play transforms your child's day.
+            <p className="text-2xl text-white/95 mb-12 leading-relaxed">
+              See how we transform playtime into brain-building time. 
+              Schedule a tour and watch our approach in action.
             </p>
-            <Button size="lg" asChild className="text-lg px-8 py-6 bg-white text-violet-900 hover:bg-gray-100">
-              <Link href="/tour">
-                Schedule Your Private Tour
-                <ArrowRight className="ml-2 w-5 h-5" />
-              </Link>
-            </Button>
+            <div className="flex flex-col sm:flex-row gap-6 justify-center">
+              <Button asChild size="lg" className="bg-white text-brand-green hover:bg-gray-100 font-bold text-xl px-12 py-8 rounded-2xl shadow-2xl">
+                <Link href="/tour">
+                  Schedule Your Tour <ArrowRight className="ml-2" />
+                </Link>
+              </Button>
+              <Button asChild variant="outline" size="lg" className="border-4 border-white text-white hover:bg-white/20 font-bold text-xl px-12 py-8 rounded-2xl">
+                <Link href="/programs">
+                  View Programs
+                </Link>
+              </Button>
+            </div>
           </div>
         </section>
 
         {/* Footer */}
-        <footer className="bg-gray-950 text-gray-400 py-12">
+        <footer className="bg-gray-950 text-gray-400 py-16">
           <div className="max-w-7xl mx-auto px-6">
-            <div className="text-center">
-              <p className="text-sm">© {new Date().getFullYear()} TALENTA.KIDS. All rights reserved.</p>
+            <div className="grid md:grid-cols-4 gap-12 mb-12">
+              <div>
+                <h3 className="font-display text-2xl font-black text-white mb-4">TALENTA.KIDS</h3>
+                <p className="text-sm leading-relaxed">
+                  Premium child development center for ages 3-12. Where intelligent play meets infinite potential.
+                </p>
+              </div>
+              
+              <div>
+                <h4 className="font-semibold text-white mb-4">Programs</h4>
+                <ul className="space-y-2 text-sm">
+                  <li><Link href="/programs" className="hover:text-brand-green transition-colors">All Programs</Link></li>
+                  <li><Link href="/approach" className="hover:text-brand-green transition-colors">NTC Approach</Link></li>
+                  <li><Link href="/about" className="hover:text-brand-green transition-colors">About Us</Link></li>
+                </ul>
+              </div>
+              
+              <div>
+                <h4 className="font-semibold text-white mb-4">Get Started</h4>
+                <ul className="space-y-2 text-sm">
+                  <li><Link href="/tour" className="hover:text-brand-green transition-colors">Schedule Tour</Link></li>
+                  <li><Link href="/contact" className="hover:text-brand-green transition-colors">Contact Us</Link></li>
+                </ul>
+              </div>
+              
+              <div>
+                <h4 className="font-semibold text-white mb-4">Contact</h4>
+                <ul className="space-y-2 text-sm">
+                  <li>123 Development Street</li>
+                  <li>City, State 12345</li>
+                  <li>+1 (555) 123-4567</li>
+                  <li>hello@talenta.kids</li>
+                </ul>
+              </div>
+            </div>
+            
+            <div className="border-t border-gray-800 pt-8 text-center text-sm">
+              <p>© {new Date().getFullYear()} TALENTA.KIDS. All rights reserved.</p>
             </div>
           </div>
         </footer>
